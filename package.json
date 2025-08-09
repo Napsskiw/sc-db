@@ -1,0 +1,14 @@
+{
+  "name": "Snitch Db",
+  "version": "1.0.0",
+  "description": "MAO NGAPAIN NGINTIP?",
+  "main": "honglai.js",
+  "scripts": {
+    "start": "node honglai.js"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "chalk": "^4.1.2",
+    "node-telegram-bot-api": "^0.61.0"
+  }
+}
